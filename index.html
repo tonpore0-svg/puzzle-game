@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>秘密のページ</title>
+
+  <style>
+
+    body {
+
+      font-family: sans-serif;
+
+      text-align: center;
+
+      padding: 40px 15px;
+
+      background: #f5f1e8;
+
+      color: #333;
+
+    }
+
+    #secret {
+
+      display: none;
+
+      margin-top: 50px;
+
+      font-size: 24px;
+
+      font-weight: bold;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <h1>何かが隠されている……</h1>
+
+  <p>画面の大きさを変えてみよう。</p>
+
+  <div id="secret">
+
+    秘密のメッセージ！
+
+  </div>
+
+  <script>
+
+    function checkSize() {
+
+      const width = window.innerWidth;
