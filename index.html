@@ -53,3 +53,12 @@ body {
 function checkSize() {
 
   document.getElementById("width").textContent =
+
+
+    window.innerWidth + " px";
+
+}
+
+window.addEventListener("resize", checkSize);
+
+checkSize()
