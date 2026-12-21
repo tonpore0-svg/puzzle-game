@@ -38,13 +38,13 @@ body {
 <script>
 function checkSize() {
   const width = window.innerWidth;
-
+  const height = window.innerHeight;
   document.getElementById("width").textContent =
     width + " px";
 
   const secret = document.getElementById("secret");
 
-  if (width <= 700) {
+  if (width <= 700 && height <= 500) {
     secret.style.display = "block";
   } else {
     secret.style.display = "none";
