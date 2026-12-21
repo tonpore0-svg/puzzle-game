@@ -1,66 +1,59 @@
 
-
 <!DOCTYPE html>
-
 <html lang="ja">
-
 <head>
-
 <meta charset="UTF-8">
-
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>画面サイズ確認</title>
-
+<title>秘密のページ</title>
 <style>
-
 body {
-
   font-family: sans-serif;
-
   text-align: center;
-
   padding: 30px 10px;
-
   background: #f5f1e8;
-
 }
-
 #width {
-
   font-size: 32px;
-
   font-weight: bold;
-
 }
-
+#secret {
+  display: none;
+  margin-top: 40px;
+  font-size: 26px;
+  font-weight: bold;
+  color: #a33;
+}
 </style>
-
 </head>
-
 <body>
 
-<h1>画面サイズ確認</h1>
-
+<h1>何かが隠されている……</h1>
 <p>現在の画面の幅は：</p>
-
 <div id="width"></div>
 
-<p>ウィンドウの大きさを変えてみてね。</p>
+<div id="secret">
+秘密のメッセージ！
+</div>
 
 <script>
-
 function checkSize() {
+  const width = window.innerWidth;
 
   document.getElementById("width").textContent =
+    width + " px";
 
+  const secret = document.getElementById("secret");
 
-    window.innerWidth + " px";
-
+  if (width <= 850) {
+    secret.style.display = "block";
+  } else {
+    secret.style.display = "none";
+  }
 }
-window.addEventListener("resize", checkSize);
 
-checkSize()
+window.addEventListener("resize", checkSize);
+checkSize();
 </script>
+
 </body>
 </html>
