@@ -39,6 +39,8 @@ body {
 function checkSize() {
   const width = window.innerWidth;
   const height = window.innerHeight;
+  document.getElementById("size").textContent =
+  "幅：" + width + "px / 高さ：" + height + "px";
   document.getElementById("width").textContent =
     width + " px";
 
@@ -56,4 +58,5 @@ checkSize();
 </script>
 
 </body>
+  <p id="size"></p>
 </html>
